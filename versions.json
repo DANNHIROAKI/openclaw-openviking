@@ -1,0 +1,17 @@
+{
+  "generated_on": "2026-04-14",
+  "openclaw": {
+    "latest_stable_seen": "2026.4.12",
+    "latest_prerelease_seen": "2026.4.14-beta.1"
+  },
+  "openviking": {
+    "latest_core_release_seen": "v0.3.6"
+  },
+  "openviking_plugin": {
+    "latest_clawhub_release_seen": "2026.4.13",
+    "vendored_source_commit": "cd978a2c4a172d6eb8318cab3f4b7ee17c486848",
+    "vendored_source_package_json_version": "2026.4.9",
+    "runtime_id": "openviking",
+    "slot": "plugins.slots.contextEngine"
+  }
+}
